@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urban Threads | Clothing Brand</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- Reusable clothing shapes (internal images) -->
+  <svg width="0" height="0" class="position-absolute">
+    <symbol id="tshirt" viewBox="0 0 200 200"><path d="M60 36 L82 26 Q100 48 118 26 L140 36 L176 70 L152 94 L136 80 L136 172 L64 172 L64 80 L48 94 L24 70 Z"/></symbol>
+    <symbol id="jeans" viewBox="0 0 200 200"><path d="M66 18 L134 18 L140 180 L107 180 L100 78 L93 180 L60 180 Z"/></symbol>
+    <symbol id="dress" viewBox="0 0 200 200"><path d="M84 14 L92 14 Q100 30 108 14 L116 14 L122 66 L150 176 Q100 196 50 176 L78 66 Z"/></symbol>
+  </svg>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3" href="#home">🛍️ Urban Threads</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">🏠 Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">ℹ️ About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#collections">👕 Collections</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">🏬 Shop</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#collections">👨 Men</a></li>
+              <li><a class="dropdown-item" href="#collections">👩 Women</a></li>
+              <li><a class="dropdown-item" href="#collections">🧒 Kids</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#collections">🏷️ Sale Items</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#contact">📞 Contact</a></li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search clothes...">
+          <button class="btn btn-warning" type="submit">🔍</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="bg-dark text-white py-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-6 text-center text-lg-start">
+          <h6 class="text-warning text-uppercase fw-semibold">✨ New Season 2026</h6>
+          <h1 class="display-4 fw-bold mb-3">Wear Your Style With Confidence</h1>
+          <p class="lead text-light mb-4">
+            Trendy, comfortable and affordable clothing for the whole family. Premium fabrics,
+            modern designs and outfits made for every occasion.
+          </p>
+          <a href="#collections" class="btn btn-warning btn-lg fw-semibold me-2 mb-2">🛒 Shop Now</a>
+          <a href="#about" class="btn btn-outline-light btn-lg mb-2">👇 Learn More</a>
+        </div>
+        <div class="col-12 col-lg-6">
+          <svg viewBox="0 0 600 380" class="w-100 rounded-4 shadow">
+            <rect width="600" height="380" fill="#ffc107"/>
+            <circle cx="520" cy="60" r="70" fill="#fff" opacity=".3"/>
+            <circle cx="70" cy="330" r="80" fill="#fff" opacity=".3"/>
+            <use href="#tshirt" x="30" y="90" width="200" height="200" fill="#dc3545"/>
+            <use href="#dress" x="200" y="50" width="220" height="280" fill="#212529"/>
+            <use href="#jeans" x="390" y="90" width="180" height="220" fill="#0d6efd"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-5">
+    <div class="container py-3">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-md-6">
+          <svg viewBox="0 0 600 400" class="w-100 rounded-4 shadow">
+            <rect width="600" height="400" fill="#e9ecef"/>
+            <rect x="60" y="80" width="480" height="270" fill="#212529"/>
+            <rect x="60" y="80" width="480" height="50" fill="#dc3545"/>
+            <text x="300" y="115" font-size="26" font-weight="bold" text-anchor="middle" fill="#fff">URBAN THREADS</text>
+            <rect x="90" y="160" width="160" height="130" fill="#cfe2ff"/>
+            <rect x="350" y="160" width="160" height="130" fill="#cfe2ff"/>
+            <use href="#dress" x="110" y="165" width="100" height="120" fill="#dc3545"/>
+            <use href="#jeans" x="380" y="165" width="100" height="120" fill="#0d6efd"/>
+            <rect x="270" y="170" width="60" height="180" fill="#ffc107"/>
+            <rect x="0" y="350" width="600" height="50" fill="#adb5bd"/>
+          </svg>
+        </div>
+        <div class="col-12 col-md-6">
+          <h6 class="text-warning text-uppercase fw-semibold">Who We Are</h6>
+          <h2 class="fw-bold mb-3">About Urban Threads</h2>
+          <p class="text-secondary fs-5">
+            Started in 2018, Urban Threads is a modern clothing brand that believes fashion should be
+            comfortable, affordable and accessible to everyone.
+          </p>
+          <p class="text-secondary">
+            Every piece is made from high quality fabric and carefully stitched by skilled artisans.
+          </p>
+          <ul class="list-unstyled fw-semibold">
+            <li class="mb-2">✅ Premium quality fabrics</li>
+            <li class="mb-2">✅ Modern and trendy designs</li>
+            <li class="mb-2">✅ Fast delivery all over the country</li>
+            <li class="mb-2">✅ Easy return and exchange policy</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section id="collections" class="py-5 bg-white">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <h6 class="text-warning text-uppercase fw-semibold">Our Collections</h6>
+        <h2 class="fw-bold">Choose Your Perfect Outfit</h2>
+        <p class="text-muted">Explore our most popular categories for men, women and kids.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0">
+            <svg viewBox="0 0 400 260" class="card-img-top">
+              <rect width="400" height="260" fill="#cfe2ff"/>
+              <use href="#tshirt" x="50" y="40" width="160" height="160" fill="#0d6efd"/>
+              <use href="#jeans" x="210" y="50" width="140" height="170" fill="#052c65"/>
+            </svg>
+            <div class="card-body text-center">
+              <h4 class="card-title fw-bold">👨 Men's Collection</h4>
+              <p class="card-text text-muted">Stylish shirts, t-shirts, jeans and jackets for a sharp everyday look.</p>
+              <p class="fw-bold text-success fs-5">Starting from Rs. 1,999</p>
+            </div>
+            <div class="card-footer bg-white border-0 text-center pb-4">
+              <a href="#" class="btn btn-primary">🛒 Shop Men</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0">
+            <svg viewBox="0 0 400 260" class="card-img-top">
+              <rect width="400" height="260" fill="#f8d7da"/>
+              <use href="#dress" x="40" y="20" width="190" height="220" fill="#dc3545"/>
+              <use href="#dress" x="220" y="60" width="140" height="170" fill="#6f42c1"/>
+            </svg>
+            <div class="card-body text-center">
+              <h4 class="card-title fw-bold">👩 Women's Collection</h4>
+              <p class="card-text text-muted">Elegant dresses, kurtis, tops and ethnic wear for every occasion.</p>
+              <p class="fw-bold text-success fs-5">Starting from Rs. 2,499</p>
+            </div>
+            <div class="card-footer bg-white border-0 text-center pb-4">
+              <a href="#" class="btn btn-danger">❤️ Shop Women</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 mx-md-auto mx-lg-0">
+          <div class="card h-100 shadow-sm border-0">
+            <svg viewBox="0 0 400 260" class="card-img-top">
+              <rect width="400" height="260" fill="#fff3cd"/>
+              <use href="#tshirt" x="60" y="60" width="130" height="130" fill="#fd7e14"/>
+              <use href="#jeans" x="210" y="70" width="110" height="130" fill="#20c997"/>
+            </svg>
+            <div class="card-body text-center">
+              <h4 class="card-title fw-bold">🧒 Kids Collection</h4>
+              <p class="card-text text-muted">Soft, colorful and playful outfits made from skin-friendly fabrics.</p>
+              <p class="fw-bold text-success fs-5">Starting from Rs. 999</p>
+            </div>
+            <div class="card-footer bg-white border-0 text-center pb-4">
+              <a href="#" class="btn btn-warning">🧺 Shop Kids</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <h4 class="fw-bold">🛍️ Urban Threads</h4>
+          <p class="text-secondary">Modern clothing for men, women and kids. Quality you can feel, style you can trust.</p>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="fw-bold text-uppercase">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#home" class="text-decoration-none text-secondary">Home</a></li>
+            <li><a href="#about" class="text-decoration-none text-secondary">About Us</a></li>
+            <li><a href="#collections" class="text-decoration-none text-secondary">Collections</a></li>
+            <li><a href="#contact" class="text-decoration-none text-secondary">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h6 class="fw-bold text-uppercase">Contact Us</h6>
+          <ul class="list-unstyled text-secondary">
+            <li class="mb-2">📍 Main Bazaar, Kohat, Pakistan</li>
+            <li class="mb-2">📞 +92 300 1234567</li>
+            <li class="mb-2">✉️ info@urbanthreads.com</li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h6 class="fw-bold text-uppercase">Follow Us</h6>
+          <a href="https://www.facebook.com" target="_blank" class="btn btn-sm btn-outline-light mb-1">Facebook</a>
+          <a href="https://www.instagram.com" target="_blank" class="btn btn-sm btn-outline-light mb-1">Instagram</a>
+          <a href="https://www.linkedin.com" target="_blank" class="btn btn-sm btn-outline-light mb-1">LinkedIn</a>
+          <a href="https://www.youtube.com" target="_blank" class="btn btn-sm btn-outline-light mb-1">YouTube</a>
+        </div>
+      </div>
+      <hr class="border-secondary mt-4">
+      <p class="text-center text-secondary small mb-0">&copy; 2026 Urban Threads. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
